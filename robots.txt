@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://almanhajiya.com/sitemap.xml
